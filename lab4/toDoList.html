@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>To Do Organizer</title>
+        <link rel="stylesheet" href="lab4.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    </head>
+    <body>      
+        <section class="to-do-list">
+            <h2>To Do Orgnaizer</h2>
+            <form id="todoForm">
+                <input type="text" id="todoInput" placeholder="Add a new task" required>
+                <button type="submit">Add</button>
+            </form>
+            <table class="todo-table" id="todoTable">
+                <thead>
+                    <tr>
+                        <th>Done</th>
+                        <th>Task</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="todoList">
+                    <tr>
+                        <td><input type="checkbox" class="todo-checkbox"></td>
+                        <td class="todo-task">Study JS Course</td>
+                        <td><button class="delete-todo"><i class="fa-solid fa-trash-can"></i></button></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="todo-checkbox"></td>
+                        <td class="todo-task">Practise JS More</td>
+                        <td><button class="delete-todo"><i class="fa-solid fa-trash-can"></i></button></td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" class="todo-checkbox"></td>
+                        <td class="todo-task">Go To Gym</td>
+                        <td><button class="delete-todo"><i class="fa-solid fa-trash-can"></i></button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    <script src="toDoList.js" defer></script>
+    </body>
+</html>

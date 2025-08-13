@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Grades</title>
+        <link rel="stylesheet" href="lab4.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    </head>
+    <body>
+        <section class="studentGrade">
+            <form action="submit">
+                <div class="radio-container">
+                    <span>Department:</span>
+                    <input type="radio" id="sd" name="option" value="SD">
+                    <label for="sd">SD</label>
+                    <input type="radio" id="os" name="option" value="OS">
+                    <label for="os">OS</label>
+                    <input type="radio" id="el" name="option" value="EL" checked>
+                    <label for="el">EL</label>
+                </div>
+                <label for="studentName">Student Name</label>
+                <input type="input" id="studentName" name="studentName" required>
+                <label for="studentGrade">Student Grade</label>
+                <input type="input" id="studentGrade" name="studentGrade" min="0" max="100" required> 
+                <button>Add</button>
+            </form>
+            <label for="sort">Sort</label>
+            <select name="sort" id="sort">
+                <option value="name">By Name</option>
+                <option value="grade">By Grade</option>
+            </select>
+            <label for="sortType">Sort Type</label>
+            <select name="sortType" id="sortType">
+                <option value="ascending">ascending</option>
+                <option value="descending">descending</option>
+            </select>
+            <label for="filter">Filter</label>
+            <select name="filter" id="filter">
+                <option value="all">All Students</option>
+                <option value="failed">Failed Students (Grade < 60)</option>
+                <option value="passed">Passed Students (Grade >= 60)</option>
+            </select>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Student Grade</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable">
+                    <tr>
+                        <td>ahmed</td>
+                        <td>0</td>
+                        <td><button class="deleteBtn"><i class="fa-solid fa-trash"></i></button></td>
+                    </tr>
+                    <tr>
+                        <td>eman</td>
+                        <td>60</td>
+                        <td><button class="deleteBtn"><i class="fa-solid fa-trash"></i></button></td>
+                    </tr>
+                    <tr>
+                        <td>mona</td>
+                        <td>100</td>
+                        <td><button class="deleteBtn"><i class="fa-solid fa-trash"></i></button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </body>
+</html>
